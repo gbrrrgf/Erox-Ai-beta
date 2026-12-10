@@ -1,0 +1,6 @@
+{
+  "name": "Erox IA Beta",
+  "description": "Assistente de inteligência artificial conversacional e multimodal com modos especializados e sugestões de prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
